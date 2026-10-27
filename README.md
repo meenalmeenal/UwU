@@ -10,8 +10,7 @@
  
 </div>
 
- 
- Tech Stack
+## Tech Stack
  
 | Category | Tools & Languages |
 | :--- | :--- |
@@ -20,45 +19,51 @@
 | **Quantum ML** | PennyLane — hybrid quantum-classical neural networks, variational circuits |
 | **Graph ML** | GCN-based Siamese networks, PyTorch Geometric, k-NN graph construction |
 | **Computer Vision / Audio** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="30"/> OpenCV &nbsp; librosa (onset/beat detection) &nbsp; yt-dlp |
-| **NLP & GenAI** | Groq API (Llama 3.3 70B), Gemini Vision OCR, RAG Systems, ChromaDB |
-| **Backend & Mobile** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="30"/> FastAPI &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="30"/> ReactJS &nbsp; Android (ExoPlayer/Media3, Retrofit) &nbsp; Node.js (basic) |
+| **NLP & GenAI** | Groq API (Llama 3.3 70B), Gemini Vision OCR, RAG Systems, Agentic AI, ChromaDB, LangSmith |
+| **Backend & Mobile** | <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" width="30"/> FastAPI &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="30"/> ReactJS &nbsp; REST APIs (Razorpay, Jira, Zephyr) &nbsp; Android (ExoPlayer/Media3, Retrofit) &nbsp; Node.js (basic) |
 | **QA & Automation** | Zephyr, Jira, Playwright, Cucumber.js/Gherkin, GitHub Actions CI/CD |
-| **Cloud / Databases / Tools** | Firebase &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="30"/> MySQL &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="30"/> Git, Jupyter, VS Code |
+| **Cloud / Databases / Tools** | Firebase &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="30"/> MySQL &nbsp; SQLite &nbsp; <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="30"/> Git, Jupyter, VS Code |
  
 ---
  
 ## Experience
  
-### R&D Intern — Samsung PRISM *(Sep 2025 – Present)*
+### R&D Intern — Samsung PRISM *(Sep 2025 – Jan 2026)* · [Certificate](https://drive.google.com/file/d/1MaAY8RKtmd4QLFEBbf0RDeXoQ8r0DJKL/view?usp=sharing)
 *AI-driven Test Automation Research*
-- Built an end-to-end AI-driven Zephyr Test Case Automation pipeline (**PRISM**), cutting sprint test authoring effort from ~40% to <10% using Groq/LLaMA 3.3 70B.
+- Built an end-to-end AI-driven Zephyr Test Case Automation pipeline (**PRISM**) using Groq/LLaMA 3.3 70B, cutting manual QA authoring effort by 70–80% (sprint test authoring from ~40% to <10% of effort).
 - Engineered a multi-source collector (Jira REST API + GitHub PRs + OpenAPI/Swagger specs) auto-generating positive, negative, boundary, and risk-based test cases with schema validation & deduplication.
 - Integrated Zephyr Essential Cloud API for auto-publishing test cases, test cycles, and execution sync — full Jira–Zephyr–CI/CD traceability.
-- Implemented GitHub Actions CI/CD generating Playwright + Gherkin/Cucumber.js automation stubs on every push, cutting regression pack assembly from 3–5 days to <1 day.
+- Implemented GitHub Actions CI/CD that triggers AI test generation on every push and produces Playwright + Gherkin/Cucumber.js automation stubs, cutting regression pack assembly from 3–5 days to <1 day.
 ---
  
 ## Featured Projects
  
 ### SmartGrader — AI Answer Sheet Evaluator
-*LLM-powered automated grading pipeline*
+*LLM-powered automated grading pipeline* · [Repo](https://github.com/meenalmeenal/smartgrader_3)
 - **AI Core:** Llama 3.3 70B via Groq API with Gemini Vision OCR for answer sheet ingestion.
 - **Scoring:** Hybrid retrieval engine (BM25 + fuzzy + cosine semantic similarity, weighted 0.25/0.15/0.60) for partial-credit and diagram-based grading.
 - **Tech:** FastAPI backend + React frontend with confidence-scored outputs (80–100% auto-accept, 55–79% spot-check, <55% flagged for review).
 
+### Payment Retry Recovery Agent — Agentic AI
+*Stateful agent for recovering failed payments* · [Repo](https://github.com/meenalmeenal/Payment_Retry_Recovery)
+- Built a stateful agentic AI system (diagnose → decide → act → check loop) using Groq LLM to classify payment decline codes and adaptively select recovery strategies.
+- Attempt-aware escalation logic switches strategies (e.g., delayed retry → mandate switch) instead of repeating failed actions, with a stopping rule for human handoff.
+- Integrated Razorpay test-mode APIs with full audit-trail logging (SQLite + LangSmith tracing); recovered Rs.104,158 of Rs.133,443 at risk (82%) on a 50-transaction test batch.
+
 ### QCNN-XAI — Explainable Hybrid Quantum-Classical Neural Network
-*Quantum ML for disease prediction*
+*Quantum ML for disease prediction* · [Repo](https://github.com/meenalmeenal/QCNN_XAI_EarlyDiseasePred)
 - Built a hybrid quantum-classical neural network (PennyLane + PyTorch) with a 4-qubit variational circuit (angle encoding, entangling CNOT layers).
 - Benchmarked on the UCI Heart Disease dataset: 81.67% accuracy (16 trainable quantum parameters) vs 83.33% for the classical MLP baseline (hundreds of parameters) — near-parity at extreme parameter efficiency.
 - Implemented SHAP-based explainability, identifying `thal` as the top clinical risk indicator across architectures.
 
-### GNN Partial Fingerprint Matching
-*Graph-based biometric matching for damaged fingerprints*
+### GNN Partial Fingerprint Matching *(in progress)*
+*Graph-based biometric matching for damaged fingerprints* · [Repo](https://github.com/meenalmeenal/GNN_partialMatchingFIngerprint)
 - Building a partial/damaged fingerprint matching system using GCN-based Siamese networks over minutiae graphs, avoiding image inpainting/completion.
 - Implemented minutiae extraction (Gabor enhancement, skeletonization, crossing-number detection) and k-NN graph construction (PyTorch Geometric), validated on real SOCOFing samples.
 - Designing GCN Siamese encoder with triplet loss for cosine-similarity gallery matching; evaluation via Rank-1 accuracy and EER.
 
 ### Custom Piano Tiles — AI Beat-Synced Rhythm Game (Android)
-*Auto-generates rhythm gameplay from any YouTube song*
+*Auto-generates rhythm gameplay from any YouTube song* · [Repo](https://github.com/meenalmeenal/Custom_Piano_Tiles)
 - Android app (Kotlin) with a FastAPI backend using yt-dlp audio extraction + librosa onset/beat detection to auto-generate tile patterns.
 - Real-time audio streaming & playback sync via ExoPlayer (Media3), custom-canvas tile rendering, judgment-line scoring (Perfect/Good/OK), tap & hold mechanics, BPM-adaptive scroll speed.
 - Queue-based tile spawning system with Retrofit-based REST integration between Android client and Python backend.
@@ -66,7 +71,7 @@
  
 ## Other Projects
  
-### Skin Concern Detection Model using LLM & CV
+### Skin Concern Detection Model using LLM & CV *(in development)*
 *Deep learning system for facial skin analysis*
 - Detects acne, PIH, and other skin conditions from facial images using OpenCV preprocessing & augmentation.
 - LLM + RAG-based skincare recommendation engine suggesting ingredients and products.
@@ -86,8 +91,8 @@
  
 ## Achievements & Certifications
  
-- **NPTEL** — Introduction to Large Language Models *(Apr 2026)*
-- **1st Place** – SynthAI Competition, Techspardha '25 — *NIT Kurukshetra (Feb 2025)*
+- **NPTEL** — Introduction to Large Language Models *(Apr 2026)* · [Certificate](https://drive.google.com/file/d/1qe8-5C9jljsDYmzO_Q8PTK6fBDoyoTqP/view?usp=sharing)
+- **1st Place** – SynthAI Competition, Techspardha '25 — *NIT Kurukshetra (Feb 2025)* · [Certificate](https://drive.google.com/file/d/1hrnY6tKsKOrx6Nn4y0NO1fpejOV2Ynh2/view?usp=sharing)
 ---
  
 ## Currently Learning
@@ -111,7 +116,7 @@
  
 ## Fun Fact
  
-I love building **AI systems that solve real-world problems** — from automated QA pipelines to quantum ML for healthcare and graph-based biometric matching.
+I love building **AI systems that solve real-world problems** — from automated QA pipelines to agentic payment recovery and quantum ML for healthcare.
  
 <div align="center">
   <i>If you like my work, consider starring my repositories!</i>
